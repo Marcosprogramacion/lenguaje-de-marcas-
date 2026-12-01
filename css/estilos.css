@@ -231,7 +231,7 @@ img{
 
 }
 
-.animes-destacados{
+.animes-destacados, .mangas-destacados{
 
     display: flex;
     flex-wrap: wrap;
@@ -239,7 +239,7 @@ img{
 
 }
 
-.animes-destacados__titulo{
+.animes-destacados__titulo, .mangas-destacados__titulo{
 
     width: 100%;
     text-align: center;
