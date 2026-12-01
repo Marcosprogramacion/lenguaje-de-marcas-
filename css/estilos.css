@@ -235,6 +235,7 @@ img{
 
     display: flex;
     flex-wrap: wrap;
+    justify-content: space-around;
 
 }
 
@@ -245,25 +246,38 @@ img{
     font-size: 2.5rem;
 }
 
-.animes-destacados__anime1{
+.animes-destacados__portadas{
 
     display: flex;
+    flex-direction: column;
     justify-content: space-around;
+    width: 40%;
     margin: 1.3rem;
     
 }
 
-.anime1__portada{
+.portadas__anime{
 
-    width: 30%;
+    width: 50%;
+    margin: 1.5rem;
 
 }
 
-.anime1__info{
+
+
+.animes-destacados__info{
 
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: space-around;
+    gap: 1.5rem;
+    width: 45%;
+}
+
+.anime__info{
+
+    display: flex;
+    flex-direction: column;
     text-align: center;
     font-size: 1.5rem;
     padding: 1.3rem;
@@ -291,26 +305,9 @@ img{
 
 }
 
-.animes-destacados__anime2{
 
-    display: flex;
-    justify-content: space-around;
-    margin: 1.3rem;
 
-}
 
-.anime2__info{
-
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    text-align: center;
-    font-size: 1.5rem;
-    padding: 1.3rem;
-    border: 5px solid black;
-    background-color: aliceblue;
-
-}
 
 
 
