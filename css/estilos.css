@@ -10,6 +10,7 @@ img{
 
 }
 
+/* Cabecera general */
 .cabecera{
 
     padding: 1rem;
@@ -176,7 +177,32 @@ img{
 
 }
 
+.cabecera__titulo-enlace{
 
+    display: flex;
+    align-items: center;
+
+}
+
+.titulo-enlace__enlace{
+
+    padding: 0.6rem;
+    margin: 0.8rem;
+    border: 2px solid black;
+    background-color: azure;
+    text-decoration: none;
+
+}
+
+.titulo-enlace__enlace:hover{
+
+    padding: 0.6rem;
+    margin: 0.8rem;
+    border: 2px solid azure;
+    background-color: gray;
+    text-decoration: none;
+
+}
 
 
 
