@@ -208,17 +208,7 @@ img{
 
 }
 
-.cuerpo-catalogo{
-
-    padding: 1rem;
-    background-color: rgba(245, 61, 184, 0.514);
-    display: flex;
-    flex-direction: column;
-    border-bottom: 5px solid black;
-
-}
-
-.cuerpo-catalogo__primer-articulo{
+.cuerpo__titulo-parrafo{
 
     display: flex;
     flex-direction: column;
@@ -229,7 +219,7 @@ img{
 
 }
 
-.primer-articulo__titulo{
+.titulo-parrafo__titulo{
 
     font-size: 2.5rem;
     border: 5px solid black;
@@ -237,7 +227,7 @@ img{
 
 }
 
-.primer-articulo__parrafo{
+.titulo-parrafo__parrafo{
 
     font-size: 1.2rem;
     margin: 1.3rem;
