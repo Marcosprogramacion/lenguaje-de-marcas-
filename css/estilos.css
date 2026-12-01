@@ -265,7 +265,7 @@ img{
 
 
 
-.animes-destacados__info{
+.animes-destacados__info, .mangas-destacados__info{
 
     display: flex;
     flex-direction: column;
@@ -274,7 +274,7 @@ img{
     width: 45%;
 }
 
-.anime__info{
+.anime__info, .mangas__info{
 
     display: flex;
     flex-direction: column;
