@@ -10,7 +10,7 @@ img{
 
 }
 
-/* Cabecera general */
+
 .cabecera{
 
     padding: 1rem;
@@ -146,7 +146,7 @@ img{
     font-size: 2.5rem;
     border: 5px solid black;
     background-color: aliceblue;
-    margin: 1.3rem;
+    margin-top: 1.3rem;
 
 }
 
