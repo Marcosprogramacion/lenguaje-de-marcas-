@@ -220,7 +220,15 @@ img{
     flex-direction: column;
     flex-wrap: wrap;
     text-align: center;
+    font-size: 2rem;
     margin: 1rem;
+
+}
+
+.primer-articulo__parrafo{
+
+    font-size: 1.2rem;
+
 
 }
 
@@ -235,6 +243,33 @@ img{
 
     width: 100%;
     text-align: center;
+    font-size: 2.5rem;
+}
+
+.animes-destacados__anime1{
+
+    display: flex;
+    justify-content: space-around;
+    margin: 1.3rem;
+    
+}
+
+.anime1__portada{
+
+    width: 30%;
+
+}
+
+.anime1__info{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 1.3rem;
+    border: 5px solid black;
+    background-color: aliceblue;
 }
 
 
