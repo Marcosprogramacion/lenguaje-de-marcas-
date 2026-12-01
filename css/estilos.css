@@ -10,8 +10,10 @@ img{
 
 }
 
+/* Es posible que algunas etiquetas de otros html esten contenidas entre comentarios que no corresponden al suyo porque sus funciones hacen lo mismo pero para dar semantica cambie sus nombres */
 
-.cabecera{
+/* index */
+.cabecera{ /* cabecera general */
 
     padding: 1rem;
     background-color: aqua;
@@ -69,7 +71,7 @@ img{
 
 }
 
-.cuerpo{
+.cuerpo{ /* cuerpo general */
 
     padding: 1rem;
     background-color: rgba(245, 61, 184, 0.514);
@@ -173,13 +175,17 @@ img{
 
 }
 
-.pie-de-pagina{
+.pie-de-pagina{ /* pie de pagina general */
 
     padding: 1rem;
     background-color: aqua;
     border-bottom: 5px solid black;
 
 }
+
+/* cierre index */
+
+/* catálogo */
 
 .cabecera__titulo-enlace{
 
@@ -312,6 +318,10 @@ img{
 
 }
 
+/* cierre catálogo */
+
+/* ficha fullmetal */
+
 .articulo__seccion-imagen{
 
     width: 40%;
@@ -370,7 +380,7 @@ img{
 
 }
 
-
+/* cierre ficha fullmetal */
 
 
 
