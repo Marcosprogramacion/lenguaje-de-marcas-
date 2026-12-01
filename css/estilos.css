@@ -204,14 +204,40 @@ img{
 
 }
 
+.cuerpo-catalogo{
+
+    padding: 1rem;
+    background-color: rgba(245, 61, 184, 0.514);
+    display: flex;
+    flex-direction: column;
+    border-bottom: 5px solid black;
+
+}
+
 .cuerpo-catalogo__primer-articulo{
 
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
     text-align: center;
+    margin: 1rem;
 
 }
+
+.animes-destacados{
+
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.animes-destacados__titulo{
+
+    width: 100%;
+    text-align: center;
+}
+
+
 
 
 
