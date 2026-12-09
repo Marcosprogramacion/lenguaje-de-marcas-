@@ -414,3 +414,16 @@ img{
 
 }
 
+
+
+
+
+
+.tabla__pie-de-pagina{
+
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
