@@ -413,7 +413,9 @@ img{
 }
 
 .cabecera__elementos, .cuerpo__dato, .pie-de-pagina__parrafo{
+    
   padding: 0.75rem 1rem 1rem;
+
 }
 
 
