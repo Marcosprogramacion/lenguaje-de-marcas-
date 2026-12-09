@@ -387,6 +387,7 @@ img{
 .tabla{
 
     border: 5px solid black;
+    background-color: aliceblue;
     border-collapse: collapse;
     table-layout: fixed;
 
@@ -401,20 +402,23 @@ img{
 
 .tabla__cabecera, .tabla__cuerpo, .tabla__pie-de-pagina{
 
+    border: 2px solid black;
     text-align: center;
 
 }
 
 .cuerpo__titulo{
 
+    border: 2px solid black;
     text-align: left;
     padding-left: 1.5rem;
 
 }
 
 .cabecera__elementos, .cuerpo__dato, .pie-de-pagina__parrafo{
-    
-  padding: 0.75rem 1rem 1rem;
+
+    border: 2px solid black;
+    padding: 0.75rem 1rem 1rem;
 
 }
 
