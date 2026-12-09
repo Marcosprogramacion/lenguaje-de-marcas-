@@ -382,3 +382,35 @@ img{
 
 /* cierre ficha fullmetal */
 
+/* Tabla comparativa */
+
+.tabla{
+
+    display: flex;
+    flex-wrap: wrap;
+    border: 5px solid black;
+
+}
+
+.tabla__titulo{
+
+    width: 100%;
+    font-size: 1.5rem;
+
+}
+
+.tabla__cabecera{
+
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.cabecera__elementos{
+
+    display: flex;
+    gap: 1.5rem;
+
+}
+
