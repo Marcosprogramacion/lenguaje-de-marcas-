@@ -360,7 +360,7 @@ img{
 
 }
 
-.fullmetal-info{
+.info{
 
     width: 40%;
     display: flex;
@@ -370,7 +370,7 @@ img{
 
 }
 
-.fullmetal-info2{
+.info2{
 
     width: 40%;
     display: flex;
@@ -381,7 +381,4 @@ img{
 }
 
 /* cierre ficha fullmetal */
-
-
-
 
