@@ -3,20 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>All anime</title>
+    <title>Tabla comparativa</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-    <header>
-        <a href="index.html"> Volver a la página de inicio</a>
-        <h1>Tabla comparativa</h1>
-        <nav>
-            <ul>
-                <li><img src="assets/imagenes/profile.png" alt="Perfil logo"></li>
-                <li><img src="assets/imagenes/setting.png" alt="Ajuste logo"></li>
-                <li><img src="assets/imagenes/telephone.png" alt="Contacto logo"></li>
+
+    <header class="cabecera">
+        <div class="cabecera__titulo-enlace">
+            <nav>
+                <a class="titulo-enlace__enlace" href="index.html"> Volver a la página de inicio</a>
+            </nav>
+            <h1 class="cabecera__titulo">Tabla comparativa</h1>
+        </div>
+        <nav class="cabecera__menu">
+            <ul class="menu__lista-desordenada">
+                <li class="lista-desordenada">
+                    <img class="opcion__imagen" src="assets/imagenes/profile.png" alt="Perfil logo">
+                    <p class="opcion__texto">Perfil</p>
+                </li>
+                <li class="lista-desordenada">
+                    <img class="opcion__imagen" src="assets/imagenes/setting.png" alt="Ajuste logo">
+                    <p class="opcion__texto">Ajustes</p>
+                </li>
+                <li class="lista-desordenada">
+                    <img class="opcion__imagen" src="assets/imagenes/telephone.png" alt="Contacto logo">
+                    <p class="opcion__texto">Contacto</p>
+                </li>
             </ul>
         </nav>
     </header>
+
     <main>
         <table>
             <caption><strong>Tabla comparativa</strong></caption>
