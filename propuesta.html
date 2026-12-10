@@ -24,35 +24,35 @@
                 <fieldset class="formulario__seccion">
                     <legend><strong>Información Básica</strong></legend>
                     <p class="seccion__parrafo">
-                        <label for="titulo">Título de la obra <span class="parrafo__asterisco">*</span>:</label><br>
-                        <input type="text" id="titulo" name="titulo" required minlength="2" maxlength="100">
+                        <label class="parrafo__elemento" for="titulo">Título de la obra <span class="parrafo__asterisco">*</span>:</label><br>
+                        <input class="parrafo__elemento"  type="text" id="titulo" name="titulo" required minlength="2" maxlength="100">
                     </p>
                     <p class="seccion__parrafo">
-                        <label for="tipo">Tipo <span class="parrafo__asterisco">*</span>:</label><br>
-                        <select id="tipo" name="tipo" required>
+                        <label class="parrafo__elemento" for="tipo">Tipo <span class="parrafo__asterisco">*</span>:</label><br>
+                        <select class="parrafo__elemento" id="tipo" name="tipo" required>
                             <option value="">-- Selecciona una opción --</option>
                             <option value="anime">Anime</option>
                             <option value="manga">Manga</option>
                         </select>
                     </p>
                     <p class="seccion__parrafo">
-                        <label for="imagen">URL de la imagen de portada <span class="parrafo__asterisco">*</span>:</label><br>
-                        <input type="url" id="imagen" name="imagen" required placeholder="https://ejemplo.com/portada.jpg">
+                        <label class="parrafo__elemento" for="imagen">URL de la imagen de portada <span class="parrafo__asterisco">*</span>:</label><br>
+                        <input class="parrafo__elemento" type="url" id="imagen" name="imagen" required placeholder="https://ejemplo.com/portada.jpg">
                     </p>
                 </fieldset>
                 <fieldset class="formulario__seccion">
                     <legend><strong>Métricas y Datos Clave</strong></legend>
                     <p class="seccion__parrafo">
-                        <label for="puntuacion">Puntuación (de 0 a 10) <span class="parrafo__asterisco">*</span>:</label><br>
-                        <input type="number" id="puntuacion" name="puntuacion" min="0" max="10" step="0.01" required>
+                        <label class="parrafo__elemento" for="puntuacion">Puntuación (de 0 a 10) <span class="parrafo__asterisco">*</span>:</label><br>
+                        <input class="parrafo__elemento" type="number" id="puntuacion" name="puntuacion" min="0" max="10" step="0.01" required>
                     </p>
                     <p class="seccion__parrafo">
-                        <label for="episodios">Número de episodios / capítulos <span class="parrafo__asterisco">*</span>:</label><br>
-                        <input type="number" id="episodios" name="episodios" min="1" max="5000" required>
+                        <label class="parrafo__elemento" for="episodios">Número de episodios / capítulos <span class="parrafo__asterisco">*</span>:</label><br>
+                        <input class="parrafo__elemento" type="number" id="episodios" name="episodios" min="1" max="5000" required>
                     </p>
                     <p class="seccion__parrafo">
-                        <label for="estado">Estado <span class="parrafo__asterisco">*</span>:</label><br>
-                        <select id="estado" name="estado" required>
+                        <label class="parrafo__elemento" for="estado">Estado <span class="parrafo__asterisco">*</span>:</label><br>
+                        <select class="parrafo__elemento" id="estado" name="estado" required>
                             <option value="">-- Selecciona un estado --</option>
                             <option value="publishing">En publicación / emisión</option>
                             <option value="finished">Finalizado</option>
@@ -63,12 +63,12 @@
                 <fieldset class="formulario__seccion">
                     <legend><strong>Detalles Adicionales</strong></legend>
                     <p class="seccion__parrafo">
-                        <label for="fecha">Fecha de inicio de publicación (opcional):</label><br>
-                        <input type="date" id="fecha" name="fecha">
+                        <label class="parrafo__elemento" for="fecha">Fecha de inicio de publicación (opcional):</label><br>
+                        <input class="parrafo__elemento" type="date" id="fecha" name="fecha">
                     </p>
                     <p class="seccion__parrafo">
-                        <label for="sinopsis">Sinopsis (mínimo 20 caracteres) (*):</label><br>
-                        <textarea id="sinopsis" name="sinopsis" rows="5" cols="40" required minlength="20"></textarea>
+                        <label class="parrafo__elemento" for="sinopsis">Sinopsis (mínimo 20 caracteres) <span class="parrafo__asterisco">*</span>:</label><br>
+                        <textarea class="parrafo__elemento" id="sinopsis" name="sinopsis" rows="5" cols="40" required minlength="20"></textarea>
                     </p>
                 </fieldset>
                 <p class="formulario__botones">
