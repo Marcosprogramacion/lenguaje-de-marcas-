@@ -18,12 +18,12 @@
         </div>
     </header>
 
-    <main>
-        <article>
-            <section>
-                <h2>Información de la API y Atribución</h2>
-                <p>Los datos que estructuran este catálogo provienen de servicios públicos enfocados en la indexación de contenido multimedia de animación y literatura japonesa.</p>
-                <ul>
+    <main class="cuerpo">
+        <article class="cuerpo__articulo">
+            <section class="articulo__seccion">
+                <h2 class="seccion__titulo">Información de la API y Atribución</h2>
+                <p class="seccion__parrafo">Los datos que estructuran este catálogo provienen de servicios públicos enfocados en la indexación de contenido multimedia de animación y literatura japonesa.</p>
+                <ul class="seccion__lista">
                     <li><strong>API Utilizada:</strong> Jikan API (v4), una API REST no oficial pero abierta y gratuita para MyAnimeList.</li>
                     <li><strong>Mantenimiento:</strong> Desarrollada y mantenida por la comunidad de código abierto liderada por Irfan Dahdah y colaboradores en GitHub.</li>
                     <li><strong>Licencia de la API:</strong> Licencia MIT (Open Source).</li>
@@ -44,16 +44,16 @@
                 <p>A continuación se muestra un fragmento real devuelto por la API en formato <strong>JSON</strong> y cómo se ha transformado manualmente a etiquetas semánticas de <strong>HTML</strong> para mostrar la ficha del elemento.</p>
                 
                 <h3>1. Fragmento real del JSON (Código fuente)</h3>
-                <pre><code>{
-  "mal_id": 2,
-  "url": "https://myanimelist.net/manga/2/Berserk",
-  "title": "Berserk",
-  "score": 9.47,
-  "scored_by": 375410,
-  "rank": 1,
-  "status": "Publishing",
-  "chapters": null,
-  "synopsis": "Guts, a former mercenary now known as the "Black Swordsman", is looking for slaughter..."
+                    <pre><code>{
+"mal_id": 2,
+"url": "https://myanimelist.net/manga/2/Berserk",
+"title": "Berserk",
+"score": 9.47,
+"scored_by": 375410,
+"rank": 1,
+"status": "Publishing",
+"chapters": null,
+"synopsis": "Guts, a former mercenary now known as the "Black Swordsman", is looking for slaughter..."
 }</code></pre>
                 <h3>2. Conversión a HTML estructurado</h3>
                 <p>Este bloque representa cómo se traduce la estructura anterior a lenguaje de marcas para ser renderizada en el navegador:</p>

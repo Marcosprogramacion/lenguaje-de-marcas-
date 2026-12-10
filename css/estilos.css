@@ -501,3 +501,34 @@ img{
 
 /* Cierre Formulario */
 
+/* Sobre los datos */
+
+.cuerpo__articulo{
+
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.articulo__seccion{
+
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.seccion__titulo{
+
+    width: 100%;
+    text-align: center;
+
+}
+
+.seccion__lista{
+
+    border: 2px solid black;
+    background-color: aliceblue;
+    list-style: none;
+    padding: 1rem;
+    margin: 1rem;
+}
