@@ -386,13 +386,15 @@ img{
 
 /* fichas */
 
-.articulo__seccion-imagen {
+.articulo__seccion-imagen{
+
     flex: 1 1 260px;
     max-width: 100%;
-    margin: 1.3rem;
+    margin: 1.3rem 0;
 }
 
-.info__titulo {
+.info__titulo{
+
     text-align: center;
     width: 100%;
     font-size: 1.5rem;
@@ -401,7 +403,8 @@ img{
     background-color: aliceblue;
 }
 
-.articulo__seccion-sinopsis {
+.articulo__seccion-sinopsis{
+
     width: 100%;
     margin: 1.3rem 0;
     font-size: 1rem;
@@ -410,7 +413,8 @@ img{
     background-color: aliceblue;
 }
 
-.articulo__div {
+.articulo__div{
+
     width: 100%;
     margin: 1.3rem 0;
     display: flex;
@@ -421,7 +425,8 @@ img{
 }
 
 .info,
-.info2 {
+.info2{
+
     flex: 1 1 280px;
     min-width: 0;
     display: flex;
@@ -569,7 +574,6 @@ img{
 .cuerpo__articulo{
 
     display: flex;
-    flex-direction: column;
     gap: 1rem;
     min-width: 0;
     max-width: 100%;
