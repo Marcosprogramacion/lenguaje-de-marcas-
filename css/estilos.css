@@ -434,42 +434,49 @@ img{
 
 /* Tabla comparativa */
 
-.tabla{
+.tabla__contenedor {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    margin: 1rem 0;
+}
 
+.tabla {
+    width: 100%;
+    max-width: 100%;
     border: 5px solid black;
     background-color: aliceblue;
     border-collapse: collapse;
-    table-layout: fixed;
-
+    table-layout: auto;
 }
 
-.tabla__titulo{
-
+.tabla__titulo {
     font-size: 1.5rem;
     padding: 1rem;
-
+    caption-side: bottom;
 }
 
-.tabla__cabecera, .tabla__cuerpo, .tabla__pie-de-pagina{
-
+.tabla__cabecera,
+.tabla__cuerpo,
+.tabla__pie-de-pagina {
     border: 2px solid black;
     text-align: center;
-
 }
 
-.cuerpo__titulo{
-
+.cuerpo__titulo {
     border: 2px solid black;
     text-align: left;
-    padding-left: 1.5rem;
-
+    padding-left: 1rem;
+    overflow-wrap: break-word;
 }
 
-.cabecera__elementos, .cuerpo__dato, .pie-de-pagina__parrafo{
-
+.cabecera__elementos,
+.cuerpo__dato,
+.pie-de-pagina__parrafo {
     border: 2px solid black;
-    padding: 0.75rem 1rem 1rem;
-
+    padding: 0.75rem 0.75rem 1rem;
+    overflow-wrap: break-word;
 }
 
 /* Cierre Tabla comparativa */
