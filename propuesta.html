@@ -24,11 +24,11 @@
                 <fieldset class="formulario__seccion">
                     <legend><strong>Información Básica</strong></legend>
                     <p class="seccion__parrafo">
-                        <label for="titulo">Título de la obra (*):</label><br>
+                        <label for="titulo">Título de la obra <span class="parrafo__asterisco">*</span>:</label><br>
                         <input type="text" id="titulo" name="titulo" required minlength="2" maxlength="100">
                     </p>
                     <p class="seccion__parrafo">
-                        <label for="tipo">Tipo (*):</label><br>
+                        <label for="tipo">Tipo <span class="parrafo__asterisco">*</span>:</label><br>
                         <select id="tipo" name="tipo" required>
                             <option value="">-- Selecciona una opción --</option>
                             <option value="anime">Anime</option>
@@ -36,22 +36,22 @@
                         </select>
                     </p>
                     <p class="seccion__parrafo">
-                        <label for="imagen">URL de la imagen de portada (*):</label><br>
+                        <label for="imagen">URL de la imagen de portada <span class="parrafo__asterisco">*</span>:</label><br>
                         <input type="url" id="imagen" name="imagen" required placeholder="https://ejemplo.com/portada.jpg">
                     </p>
                 </fieldset>
-                <fieldset>
-                    <legend>Métricas y Datos Clave</legend>
-                    <p>
-                        <label for="puntuacion">Puntuación (de 0 a 10) (*):</label><br>
+                <fieldset class="formulario__seccion">
+                    <legend><strong>Métricas y Datos Clave</strong></legend>
+                    <p class="seccion__parrafo">
+                        <label for="puntuacion">Puntuación (de 0 a 10) <span class="parrafo__asterisco">*</span>:</label><br>
                         <input type="number" id="puntuacion" name="puntuacion" min="0" max="10" step="0.01" required>
                     </p>
-                    <p>
-                        <label for="episodios">Número de episodios / capítulos (*):</label><br>
+                    <p class="seccion__parrafo">
+                        <label for="episodios">Número de episodios / capítulos <span class="parrafo__asterisco">*</span>:</label><br>
                         <input type="number" id="episodios" name="episodios" min="1" max="5000" required>
                     </p>
-                    <p>
-                        <label for="estado">Estado (*):</label><br>
+                    <p class="seccion__parrafo">
+                        <label for="estado">Estado <span class="parrafo__asterisco">*</span>:</label><br>
                         <select id="estado" name="estado" required>
                             <option value="">-- Selecciona un estado --</option>
                             <option value="publishing">En publicación / emisión</option>
