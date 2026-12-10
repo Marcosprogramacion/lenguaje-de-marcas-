@@ -461,5 +461,35 @@ img{
 
 }
 
+.formulario__botones{
+
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+
+}
+
+.botones{
+
+    padding: 0.6rem;
+    margin: 0.8rem;
+    border: 2px solid black;
+    background-color: azure;
+    color: blue;
+    text-decoration: none;
+
+}
+
+.botones:hover{
+
+    padding: 0.6rem;
+    margin: 0.8rem;
+    border: 2px solid rgb(241, 5, 52);
+    background-color: gray;
+    color: blue;
+    text-decoration: none;
+
+}
+
 
 
