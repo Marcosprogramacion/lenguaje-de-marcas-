@@ -133,7 +133,7 @@ img{
     
 }
 
-.cuerpo__segundo-articulo{
+.cuerpo__segundo-articulo, .cuerpo__tercer-articulo{
 
     display: flex;
     flex-wrap: wrap;
@@ -141,7 +141,7 @@ img{
 
 }
 
-.segundo-articulo__titulo{
+.segundo-articulo__titulo, .tercer-articulo__titulo{
 
     width: 100%;
     text-align: center;
@@ -172,6 +172,39 @@ img{
 .seccion1__primera-imagen, .seccion2__segunda-imagen{
 
     width: 30%;
+
+}
+
+.tercer-articulo__lista{
+
+    list-style: none;
+    padding: 1rem;
+    margin: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+}
+
+.lista__boton{
+
+    padding: 0.6rem;
+    margin: 1.5rem;
+    width: 25%;
+    border: 2px solid black;
+    background-color: azure;
+    text-decoration: none;
+
+}
+
+.lista__boton:hover{
+
+    padding: 0.6rem;
+    margin: 1.5rem;
+    width: 25%;
+    border: 2px solid azure;
+    background-color: grey;
+    text-decoration: none;
 
 }
 
@@ -533,3 +566,5 @@ img{
     padding: 1rem;
     margin: 1rem;
 }
+
+/* Cierre sobre los datos */
