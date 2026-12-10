@@ -424,7 +424,21 @@ img{
 
 /* Cierre Tabla comparativa */
 
+/* Formulario */
 
+.cuerpo__parrafo{
+
+    text-align: center;
+
+}
+
+.formulario{
+
+    border: 5px solid black;
+    background-color: aliceblue;
+    margin: 1rem;
+
+}
 
 
 
