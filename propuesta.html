@@ -9,24 +9,31 @@
 <body>
 
     <header class="cabecera">
+
         <div class="cabecera__titulo-enlace">
             <nav>
                 <a class="titulo-enlace__enlace" href="index.html"> Volver a la página de inicio</a>
             </nav>
             <h1 class="cabecera__titulo">Proponer un Nuevo Elemento al Catálogo</h1>
         </div>
+
     </header>
 
     <main class="cuerpo">
+
         <article>
+
             <p class="cuerpo__parrafo">Utiliza el siguiente formulario para proponer la incorporación de un nuevo anime o manga al catálogo. Rellena todos los campos obligatorios indicados.</p>
             <form class="formulario">
+
                 <fieldset class="formulario__seccion">
+
                     <legend><strong>Información Básica</strong></legend>
                     <p class="seccion__parrafo">
                         <label class="parrafo__elemento" for="titulo">Título de la obra <span class="parrafo__asterisco">*</span>:</label><br>
                         <input class="parrafo__elemento"  type="text" id="titulo" name="titulo" required minlength="2" maxlength="100">
                     </p>
+
                     <p class="seccion__parrafo">
                         <label class="parrafo__elemento" for="tipo">Tipo <span class="parrafo__asterisco">*</span>:</label><br>
                         <select class="parrafo__elemento" id="tipo" name="tipo" required>
@@ -35,21 +42,27 @@
                             <option value="manga">Manga</option>
                         </select>
                     </p>
+
                     <p class="seccion__parrafo">
                         <label class="parrafo__elemento" for="imagen">URL de la imagen de portada <span class="parrafo__asterisco">*</span>:</label><br>
                         <input class="parrafo__elemento" type="url" id="imagen" name="imagen" required placeholder="https://ejemplo.com/portada.jpg">
                     </p>
+
                 </fieldset>
+
                 <fieldset class="formulario__seccion">
+
                     <legend><strong>Métricas y Datos Clave</strong></legend>
                     <p class="seccion__parrafo">
                         <label class="parrafo__elemento" for="puntuacion">Puntuación (de 0 a 10) <span class="parrafo__asterisco">*</span>:</label><br>
                         <input class="parrafo__elemento" type="number" id="puntuacion" name="puntuacion" min="0" max="10" step="0.01" required>
                     </p>
+
                     <p class="seccion__parrafo">
                         <label class="parrafo__elemento" for="episodios">Número de episodios / capítulos <span class="parrafo__asterisco">*</span>:</label><br>
                         <input class="parrafo__elemento" type="number" id="episodios" name="episodios" min="1" max="5000" required>
                     </p>
+
                     <p class="seccion__parrafo">
                         <label class="parrafo__elemento" for="estado">Estado <span class="parrafo__asterisco">*</span>:</label><br>
                         <select class="parrafo__elemento" id="estado" name="estado" required>
@@ -59,24 +72,32 @@
                             <option value="paused">Pausado</option>
                         </select>
                     </p>
+
                 </fieldset>
+
                 <fieldset class="formulario__seccion">
+
                     <legend><strong>Detalles Adicionales</strong></legend>
                     <p class="seccion__parrafo">
                         <label class="parrafo__elemento" for="fecha">Fecha de inicio de publicación (opcional):</label><br>
                         <input class="parrafo__elemento" type="date" id="fecha" name="fecha">
                     </p>
+
                     <p class="seccion__parrafo">
                         <label class="parrafo__elemento" for="sinopsis">Sinopsis (mínimo 20 caracteres) <span class="parrafo__asterisco">*</span>:</label><br>
                         <textarea class="parrafo__elemento" id="sinopsis" name="sinopsis" rows="5" cols="40" required minlength="20"></textarea>
                     </p>
+
                 </fieldset>
                 <p class="formulario__botones">
                     <button class="botones" type="submit">Enviar propuesta</button>
                     <button class="botones" type="reset">Limpiar formulario</button>
                 </p>
+
             </form>
+
         </article>
+        
     </main>
 
     <footer class="pie-de-pagina">
