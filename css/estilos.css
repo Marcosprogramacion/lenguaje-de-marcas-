@@ -514,6 +514,7 @@ img{
 
     display: flex;
     flex-wrap: wrap;
+    justify-content: space-around;
 
 }
 
@@ -524,7 +525,7 @@ img{
 
 }
 
-.seccion__lista{
+.seccion__lista, .seccion__codigo{
 
     border: 2px solid black;
     background-color: aliceblue;
