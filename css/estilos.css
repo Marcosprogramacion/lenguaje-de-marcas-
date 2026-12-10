@@ -440,5 +440,20 @@ img{
 
 }
 
+.formulario__seccion{
+
+    border: 2px solid black;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.seccion__parrafo{
+
+    padding: 1rem;
+
+}
+
 
 

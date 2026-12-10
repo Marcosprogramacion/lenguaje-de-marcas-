@@ -21,13 +21,13 @@
         <article>
             <p class="cuerpo__parrafo">Utiliza el siguiente formulario para proponer la incorporación de un nuevo anime o manga al catálogo. Rellena todos los campos obligatorios indicados.</p>
             <form class="formulario">
-                <fieldset>
-                    <legend>Información Básica</legend>
-                    <p>
+                <fieldset class="formulario__seccion">
+                    <legend><strong>Información Básica</strong></legend>
+                    <p class="seccion__parrafo">
                         <label for="titulo">Título de la obra (*):</label><br>
                         <input type="text" id="titulo" name="titulo" required minlength="2" maxlength="100">
                     </p>
-                    <p>
+                    <p class="seccion__parrafo">
                         <label for="tipo">Tipo (*):</label><br>
                         <select id="tipo" name="tipo" required>
                             <option value="">-- Selecciona una opción --</option>
@@ -35,7 +35,7 @@
                             <option value="manga">Manga</option>
                         </select>
                     </p>
-                    <p>
+                    <p class="seccion__parrafo">
                         <label for="imagen">URL de la imagen de portada (*):</label><br>
                         <input type="url" id="imagen" name="imagen" required placeholder="https://ejemplo.com/portada.jpg">
                     </p>
@@ -82,6 +82,6 @@
     <footer class="pie-de-pagina">
         <p><strong>Formulario de propuesta.</strong></p>
     </footer>
-    
+
 </body>
 </html>
