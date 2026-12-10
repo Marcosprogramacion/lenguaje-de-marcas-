@@ -191,8 +191,10 @@ img{
 .lista__boton{
 
     padding: 0.6rem;
-    margin: 1.5rem;
-    width: 25%;
+    margin: 0.5rem;
+    display: inline-block;
+    text-align: center;
+    min-width: 120px;
     border: 2px solid black;
     background-color: azure;
     text-decoration: none;
@@ -202,8 +204,10 @@ img{
 .lista__boton:hover{
 
     padding: 0.6rem;
-    margin: 1.5rem;
-    width: 25%;
+    margin: 0.5rem;
+    display: inline-block;
+    text-align: center;
+    min-width: 120px;
     border: 2px solid azure;
     background-color: grey;
     text-decoration: none;
@@ -232,7 +236,10 @@ img{
 .titulo-enlace__enlace{
 
     padding: 0.6rem;
-    margin: 0.8rem;
+    margin: 0.5rem;
+    display: inline-block;
+    text-align: center;
+    min-width: 120px;
     border: 2px solid black;
     background-color: azure;
     text-decoration: none;
@@ -242,9 +249,12 @@ img{
 .titulo-enlace__enlace:hover{
 
     padding: 0.6rem;
-    margin: 0.8rem;
+    margin: 0.5rem;
+    display: inline-block;
+    text-align: center;
+    min-width: 120px;
     border: 2px solid azure;
-    background-color: gray;
+    background-color: grey;
     text-decoration: none;
 
 }
@@ -293,42 +303,33 @@ img{
 
 }
 
-.animes-destacados__portadas, .mangas-destacados__portadas{
+.animes-destacados__seccion{
 
+    margin: 1rem;
+    padding: 1rem;
     display: flex;
-    flex-direction: column;
-    justify-content: space-around;
+    width: 100%;
+    justify-content: space-between;
+
+}
+
+.seccion__portada{
+
     width: 40%;
-    margin: 1.3rem;
-    
-}
-
-.portadas__anime, .portadas__mangas{
-
-    width: 50%;
-    margin: 1.5rem;
 
 }
 
 
-
-.animes-destacados__info, .mangas-destacados__info{
-
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    gap: 1.5rem;
-    width: 45%;
-}
-
-.anime__info, .mangas__info, .info__lista-desordenada{
+.seccion__info, .info__lista-desordenada{
 
     display: flex;
     flex-direction: column;
     text-align: center;
+    justify-content: space-around;
     list-style: none;
     font-size: 1.5rem;
     padding: 1.3rem;
+    width: 40%;
     border: 5px solid black;
     background-color: aliceblue;
 }
