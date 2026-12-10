@@ -237,7 +237,11 @@ img{
 .cabecera__titulo-enlace{
 
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+    max-width: 100%;
 
 }
 
@@ -380,67 +384,53 @@ img{
 
 /* cierre catálogo */
 
-/* ficha fullmetal */
+/* fichas */
 
-.articulo__seccion-imagen{
-
-    width: 40%;
+.articulo__seccion-imagen {
+    flex: 1 1 260px;
+    max-width: 100%;
     margin: 1.3rem;
-
 }
 
-.info__titulo{
-
+.info__titulo {
     text-align: center;
     width: 100%;
     font-size: 1.5rem;
     padding: 1.3rem;
     border: 5px solid black;
     background-color: aliceblue;
-
 }
 
-.articulo__seccion-sinopsis{
-
+.articulo__seccion-sinopsis {
     width: 100%;
-    margin: 1.3rem;
+    margin: 1.3rem 0;
     font-size: 1rem;
     padding: 1.3rem;
     border: 5px solid black;
     background-color: aliceblue;
-
 }
 
-.articulo__div{
-
+.articulo__div {
     width: 100%;
-    margin: 1.3rem;
+    margin: 1.3rem 0;
     display: flex;
-    justify-content: space-around;
-
-}
-
-.info{
-
-    width: 40%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 1.5rem;
-
-}
-
-.info2{
-
-    width: 40%;
-    display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
     justify-content: space-between;
+    align-items: flex-start;
     gap: 1.5rem;
-
 }
 
-/* cierre ficha fullmetal */
+.info,
+.info2 {
+    flex: 1 1 280px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 1.5rem;
+}
+
+/* cierre fichas */
 
 /* Tabla comparativa */
 
