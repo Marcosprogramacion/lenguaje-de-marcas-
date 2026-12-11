@@ -24,16 +24,20 @@ Los datos mostrados en la plataforma han sido obtenidos utilizando la **API de M
 
 ## 2. Estructura y Contenido del Sitio Web
 
-El proyecto se divide en las siguientes páginas y componentes principales:
+El proyecto se divide en las siguientes páginas, estilos y componentes principales:
 
-*   **Página Principal (`index.html`)**: Página de bienvenida e introducción general al portal.
-*   **Catálogo (`catalogo.html`)**: Página principal del catálogo que agrupa:
-    *   **Encabezado (`<header>`)**: Navegación principal, enlace a inicio e iconos de perfil, ajustes y contacto.
-    *   **Sección Informativa (`<article>`)**: Breve descripción del objetivo del catálogo.
-    *   **Sección "Animes Destacados" (`<article>`)**: Tarjetas (`<section>`) con la información resumida de cada serie (puntuación, episodios, estado) y enlaces a fichas detalladas.
-    *   **Sección "Mangas Destacados" (`<article>`)**: Tarjetas de obras impresas destacadas (puntuación, capítulos, estado).
-    *   **Pie de página (`<footer>`)**: Derechos de autor e información legal.
-*   **Fichas de Detalle (`fichas/*.html`)**: Páginas individuales (como `fullmetal_Alchemist.html`, `Frieren.html`, `Berserk.html`) con información ampliada y sinopsis de cada obra.
+* **Página Principal (`index.html`)**: Página de bienvenida e introducción general al portal, bloque visual destacado y accesos a información y secciones principales.
+* **Catálogo (`catálogo.html`)**: Página principal del catálogo que agrupa:
+  * **Encabezado (`<header>`)**: Navegación principal, enlace a inicio e iconos de perfil, ajustes y contacto.
+  * **Sección Informativa (`<article>`)**: Breve descripción del objetivo del catálogo.
+  * **Sección "Animes Destacados" (`<article>`)**: Tarjetas (`<section>`) con la información resumida de cada serie (puntuación, episodios, estado) y enlaces a fichas detalladas.
+  * **Sección "Mangas Destacados" (`<article>`)**: Tarjetas de obras impresas destacadas (puntuación, capítulos, estado).
+  * **Pie de página (`<footer>`)**: Derechos de autor e información legal.
+* **Tabla Comparativa (`comparativa.html`)**: Tabla estructurada (`<caption>`, `<thead>`, `<tbody>`, `<tfoot>`) para comparar puntuación, número de episodios/capítulos y estado de varias obras.
+* **Formulario de Propuesta (`propuesta.html`)**: Formulario con validación nativa HTML5 (`required`, `minlength`, `maxlength`, `min`, `max`, `step`, `type="url"`, `type="date"`) organizado en `fieldset` y `legend` para proponer nuevas obras.
+* **Sobre los Datos (`sobre-los-datos.html`)**: Atribución de la fuente de datos (Jikan API v4 / MyAnimeList), ejemplos de peticiones `GET` y transformación de un fragmento JSON a marcado HTML.
+* **Fichas de Detalle (`fichas/*.html`)**: Páginas individuales (como `fichas/fullmetal_Alchemist.html`, `fichas/Frieren.html`, `fichas/Berserk.html`) con portada, información general, datos de publicación, autores/editorial y sinopsis.
+* **Hoja de Estilos (`css/estilos.css`)**: Estilos globales, maquetación flexible (`flexbox`), diseño adaptativo y soporte para `@media (prefers-color-scheme: dark)`.
 
 ---
 
@@ -83,3 +87,40 @@ Para asegurar la trazabilidad del desarrollo, se han realizado los siguientes co
 > git tag fase-1
 > git push origin fase-1
 > ```
+
+---
+
+## 6. Paleta de Colores y Tipografías
+
+### Paleta de Colores
+
+* **Modo claro (por defecto)**:
+  * Cabecera y pie de página (`.cabecera`, `.pie-de-pagina`): fondo `aqua` con borde inferior de `5px solid black`.
+  * Fondo general del cuerpo (`.cuerpo`): `rgba(245, 61, 184, 0.514)` con borde inferior de `5px solid black`.
+  * Tarjetas, bloques y contenedores (`.primera-seccion__titulo`, `.seccion__info`, `.info__lista-desordenada`, `.tabla`, `.formulario`, `.seccion__lista`, `.seccion__codigo`): fondo `aliceblue` y bordes negros (`2px` o `5px solid black`).
+  * Botones y enlaces destacados (`.lista__boton`, `.titulo-enlace__enlace`, `.info__enlace`, `.botones`): fondo `azure` con borde `2px solid black` y cambio de estado en `:hover` (fondo gris y borde actualizado).
+  * Indicador obligatorio en formulario (`.parrafo__asterisco`): `crimson`.
+* **Modo oscuro (`@media (prefers-color-scheme: dark)`)**:
+  * Fondo de `body`: `#121212` con texto `#f5f5f5`.
+  * Cabecera y pie de página: fondo `#0d3b4c` con texto `#ffffff`.
+  * Cuerpo principal: fondo `#2b1426` con texto `#f5f5f5`.
+  * Contenedores, tablas, formularios y bloques de código: fondo `#1e1e24`, texto `#f5f5f5` y bordes `#444444`.
+  * Botones y enlaces: fondo `#2a2a35`, texto `#9ecbff` y bordes `#666666`.
+
+### Tipografías
+
+* Se utiliza la tipografía predeterminada del sistema (`sans-serif` / fuente base del navegador) con escalas relativas en `rem` y tamaños ajustados según el elemento (`2.5rem` en títulos de sección principales, `1.2rem` en párrafos descriptivos y `1.25rem` en la información de las tarjetas del catálogo).
+
+---
+
+---
+
+## 7. Decisiones de Diseño Adaptable (incluida la Tabla)
+
+* **Caja global y prevención de desbordamiento horizontal**: se aplica `* { padding: 0; margin: 0; box-sizing: border-box; }`, `img { width: 100%; }` y `body { overflow-x: clip; }` para evitar desbordes horizontales no deseados en pantallas estrechas.
+* **Contenedores flexibles (`flexbox` y `flex-wrap: wrap`)**: la cabecera, el menú superior, las tarjetas de animes y mangas (`.animes-destacados__seccion` con `flex: 1 1 320px`, `.seccion__portada` con `flex: 1 1 140px` y `.seccion__info` con `flex: 1 1 180px`), las fichas (`.articulo__div`, `.info`, `.info2` con `flex: 1 1 280px` y `min-width: 0`) y las secciones del formulario se adaptan envolviendo elementos cuando no cabe el ancho mínimo.
+* **Diseño adaptable de la tabla (`comparativa.html`)**: se envuelve `.tabla` dentro de `.tabla__contenedor` con `width: 100%; max-width: 100%; min-width: 0; overflow-x: auto;` y `table-layout: auto;`, junto con `overflow-wrap: break-word;` en cabeceras y celdas para que la tabla siga siendo legible y desplazable horizontalmente en móvil sin romper el ancho de la página.
+* **Modo oscuro automático**: mediante `@media (prefers-color-scheme: dark)` se ajustan fondos, textos y bordes según la preferencia del sistema operativo o navegador.
+
+---
+
