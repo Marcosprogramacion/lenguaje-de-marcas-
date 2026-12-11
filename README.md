@@ -124,3 +124,36 @@ Para asegurar la trazabilidad del desarrollo, se han realizado los siguientes co
 
 ---
 
+## 8. Capturas del Sitio (Móvil, Escritorio, Modo Claro y Modo Oscuro)
+
+### Escritorio - Modo claro
+* **Inicio (`index.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura.jpg` — Cabecera en fila con menú de opciones a la derecha, título `"Información página"`, párrafo introductorio y recuadro central con la imagen y los selectores `<` y `>`.
+* **Catálogo (`catálogo.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura3.jpg` — Bloques de `"Información"` y `"Animes destacados"` con las portadas y tarjetas dispuestas en varias columnas.
+* **Ficha (`fichas/fullmetal_Alchemist.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura5.jpg` — Portada a la izquierda, información general a la derecha y bloques inferiores de `"Datos de Publicación"` y `"Autores y Editorial"` en dos columnas.
+* **Tabla comparativa (`comparativa.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura7.PNG` — Cabecera con enlace de vuelta y menú superior, tabla completa de 4 columnas (`Puntuacion`, `Episodios`, `Estado`) con pie y caption inferior, y pie de página.
+* **Formulario de propuesta (`propuesta.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura9.PNG` — Cabecera con enlace y título, y formulario dividido en `fieldset` (`Información Básica`, `Métricas y Datos Clave`, `Detalles Adicionales`).
+* **Sobre los datos (`sobre-los-datos.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura11.PNG` — Cabecera con enlace y título, y secciones `"Información de la API y Atribución"` y `"Peticiones HTTP Realizadas"` en formato escritorio.
+
+### Móvil - Modo claro
+* **Inicio (`index.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura2.PNG` — Menú superior envuelto en varias filas, título y párrafo ajustados al ancho estrecho y recuadro central escalado.
+* **Catálogo (`catálogo.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura4.jpg` — Secciones e ítems apilados en columna única (`Información`, `"Animes destacados"`, portada y tarjeta de información).
+* **Ficha (`fichas/fullmetal_Alchemist.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura6.jpg` — Portada ocupando el ancho disponible seguida en vertical por `"Información General de la API"` y sus datos.
+* **Tabla comparativa (`comparativa.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura8.PNG` — Cabecera reordenada en vertical con menú envuelto y tabla desplazable en contenedor adaptable con ajuste de texto en celdas.
+* **Formulario de propuesta (`propuesta.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura10.PNG` — Cabecera apilada y campos del formulario adaptados al ancho de pantalla estrecho.
+* **Sobre los datos (`sobre-los-datos.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura12.PNG` — Cabecera con enlace y título en columna y bloques de información adaptados a pantalla estrecha.
+
+### Modo oscuro
+* **Escritorio - Modo oscuro (Inicio `index.html`)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura13.jpg` — Vista de inicio con paleta oscura aplicada en cabecera (`#0d3b4c`), cuerpo (`#2b1426`) y bloques (`#1e1e24`). *(La versión móvil hereda el comportamiento adaptable de la hoja de estilos).*
+
+---
+
+---
+
+## 9. Validación, Análisis de Accesibilidad y Sitio Publicado
+
+* **Validación CSS (W3C)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura14.PNG` — Resultado del Validador CSS del W3C para `estilos.css` (CSS versión 3 + SVG): sin errores encontrados (`¡Enhorabuena! No error encontrado.`).
+* **Validación HTML**: La validación HTML corresponde a la fase 1 del proyecto.
+* **Análisis de accesibilidad y correcciones**: Durante la revisión de accesibilidad se comprobaron textos alternativos (`alt`) en imágenes, contraste en textos y etiquetas asociadas en controles de formulario. Se revisaron descripciones `alt` de las portadas e iconos para que aporten contexto, se reforzó el contraste de los botones y enlaces en modo oscuro (`#9ecbff` sobre `#2a2a35`) y se mantuvieron los `<label for="...">` vinculados a sus respectivos campos en `propuesta.html`.
+* **URL del sitio publicado**: `[URL_GITHUB_PAGES_PENDIENTE]`
+
+---
