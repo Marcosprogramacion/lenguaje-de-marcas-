@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>All Anime - Catálogo de Anime y Manga</title>
+    <link>https://marcosprogramacion.github.io/lenguaje_marcas/</link>
+    <description>Canal RSS con los animes y mangas destacados del catálogo All Anime.</description>
+    <language>es-es</language>
+    <lastBuildDate>Fri, 11 Dec 2026 19:30:00 +0100</lastBuildDate>
+    <atom:link href="https://marcosprogramacion.github.io/lenguaje_marcas/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Fullmetal Alchemist: Brotherhood</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/fichas/fullmetal_Alchemist.html</link>
+      <guid isPermaLink="true">https://marcosprogramacion.github.io/lenguaje_marcas/fichas/fullmetal_Alchemist.html</guid>
+      <description>Anime destacado en All Anime. Puntuación: 9.10 | Episodios: 64 | Estado: Finalizado. Acceso a ficha completa disponible.</description>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Shingeki no Kyojin (Attack on Titan)</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-shingeki-no-kyojin</guid>
+      <description>Anime destacado en All Anime. Puntuación: 8.55 | Episodios: 25 | Estado: Finalizado.</description>
+      <pubDate>Fri, 11 Dec 2026 18:55:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Sousou no Frieren</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/fichas/Frieren.html</link>
+      <guid isPermaLink="true">https://marcosprogramacion.github.io/lenguaje_marcas/fichas/Frieren.html</guid>
+      <description>Anime destacado en All Anime. Puntuación: 9.33 | Episodios: 28 | Estado: Finalizado. Acceso a ficha completa disponible.</description>
+      <pubDate>Fri, 11 Dec 2026 18:50:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Steins;Gate</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-steins-gate</guid>
+      <description>Anime destacado en All Anime. Puntuación: 9.07 | Episodios: 24 | Estado: Finalizado.</description>
+      <pubDate>Fri, 11 Dec 2026 18:45:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Hunter x Hunter (2011)</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-hunter-x-hunter-2011</guid>
+      <description>Anime destacado en All Anime. Puntuación: 9.04 | Episodios: 148 | Estado: Finalizado.</description>
+      <pubDate>Fri, 11 Dec 2026 18:40:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Kimetsu no Yaiba</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-kimetsu-no-yaiba</guid>
+      <description>Anime destacado en All Anime. Puntuación: 8.48 | Episodios: 26 | Estado: Finalizado.</description>
+      <pubDate>Fri, 11 Dec 2026 18:35:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Berserk</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/fichas/Berserk.html</link>
+      <guid isPermaLink="true">https://marcosprogramacion.github.io/lenguaje_marcas/fichas/Berserk.html</guid>
+      <description>Manga destacado en All Anime. Puntuación: 9.47 | Capítulos: 380+ | Estado: En publicación. Acceso a ficha completa disponible.</description>
+      <pubDate>Fri, 11 Dec 2026 18:30:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>One Piece</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-one-piece</guid>
+      <description>Manga destacado en All Anime. Puntuación: 9.22 | Capítulos: 1100+ | Estado: En publicación.</description>
+      <pubDate>Fri, 11 Dec 2026 18:25:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Monster</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-monster</guid>
+      <description>Manga destacado en All Anime. Puntuación: 9.15 | Capítulos: 162 | Estado: Finalizado.</description>
+      <pubDate>Fri, 11 Dec 2026 18:20:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Death Note</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-death-note</guid>
+      <description>Manga destacado en All Anime. Puntuación: 8.70 | Capítulos: 108 | Estado: Finalizado.</description>
+      <pubDate>Fri, 11 Dec 2026 18:15:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Vagabond</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-vagabond</guid>
+      <description>Manga destacado en All Anime. Puntuación: 9.25 | Capítulos: 327 | Estado: Pausado.</description>
+      <pubDate>Fri, 11 Dec 2026 18:10:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Naruto</title>
+      <link>https://marcosprogramacion.github.io/lenguaje_marcas/cat%C3%A1logo.html</link>
+      <guid isPermaLink="false">all-anime-naruto</guid>
+      <description>Manga destacado en All Anime. Puntuación: 7.93 | Capítulos: 700 | Estado: Finalizado.</description>
+      <pubDate>Fri, 11 Dec 2026 18:05:00 +0100</pubDate>
+    </item>
+  </channel>
+</rss>
