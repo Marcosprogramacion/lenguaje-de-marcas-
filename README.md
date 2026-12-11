@@ -154,7 +154,7 @@ Para asegurar la trazabilidad del desarrollo, se han realizado los siguientes co
 * **Validación CSS (W3C)**: `C:\Users\marco\1DAW\lenguaje_marcas\capturas proyecto\Captura14.PNG` — Resultado del Validador CSS del W3C para `estilos.css` (CSS versión 3 + SVG): sin errores encontrados (`¡Enhorabuena! No error encontrado.`).
 * **Validación HTML**: La validación HTML corresponde a la fase 1 del proyecto.
 * **Análisis de accesibilidad y correcciones**: Durante la revisión de accesibilidad se comprobaron textos alternativos (`alt`) en imágenes, contraste en textos y etiquetas asociadas en controles de formulario. Se revisaron descripciones `alt` de las portadas e iconos para que aporten contexto, se reforzó el contraste de los botones y enlaces en modo oscuro (`#9ecbff` sobre `#2a2a35`) y se mantuvieron los `<label for="...">` vinculados a sus respectivos campos en `propuesta.html`.
-* **URL del sitio publicado**: [https://marcosprogramacion.github.io/lenguaje_marcas/](https://marcosprogramacion.github.io/lenguaje_marcas/)
+* **URL del sitio publicado**: [https://marcosprogramacion.github.io/lenguaje_de_marcas/](https://marcosprogramacion.github.io/lenguaje_de_marcas/)
 
 ---
 
